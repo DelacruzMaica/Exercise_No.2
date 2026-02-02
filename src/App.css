@@ -1,0 +1,10 @@
+*{
+  margin: 0px;
+  border: 0px;
+}
+
+body {
+  border: 5px color black;
+  width: 1200px;
+  font-size: large;
+}
